@@ -1,0 +1,17 @@
+# Visual Studio build output
+Debug/
+Release/
+*.user
+
+# Unpacked originals: Pic.rar is in the repo, Sound is on the Drive link in the README (too big for GitHub)
+/The Haunted House(Project)/Pic/
+/The Haunted House(Project)/Sound/
+/The Haunted House(Project)/Sound.zip
+
+# Local tools
+.claude/
+.playwright-mcp/
+.vercel/
+node_modules/
+*.log
+/web/*.zip

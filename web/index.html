@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Haunted House</title>
+<meta name="description" content="A point-and-click horror game. A family vanished. The house was sealed. You have a flashlight.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/img/key.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Reenie+Beanie&family=Rock+Salt&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main id="stage" data-cursor="torch">
+  <canvas id="scene"></canvas>
+  <canvas id="overlay"></canvas>
+  <div id="spots"></div>
+  <div id="hammer" aria-hidden="true"><img src="assets/img/hammer.webp" alt=""></div>
+  <p id="hint" role="status"></p>
+  <button id="exit" hidden></button>
+  <button id="pause" aria-label="Pause" hidden></button>
+  <div id="card" class="layer" role="status" hidden></div>
+  <div id="menu" class="layer" hidden></div>
+  <div id="talk" class="layer" hidden></div>
+</main>
+<div id="note" class="layer" hidden></div>
+<div id="panel" class="layer" hidden></div>
+<div id="warning" class="layer" hidden>
+  <section>
+    <h2>Warning</h2>
+    <p>Ages 15 and up. Contains blood, a jumpscare, loud sounds and flashing light. Not for people with a weak heart.</p>
+    <p class="dim">This is not a true story. The characters and the place are fictional, and no disrespect to any person is intended. You can turn on reduced flashing in Settings.</p>
+    <div class="row"><button id="enter">Enter the house</button></div>
+  </section>
+</div>
+<div id="splash" class="layer"><p>iBoTs</p></div>
+<div id="turn"><p>Turn your phone sideways to enter.</p></div>
+<noscript><p style="color:#fff;padding:2rem">This game needs JavaScript.</p></noscript>
+</body>
+</html>
